@@ -1,0 +1,5 @@
+{
+  "name": "Copy of React EIS Analyzer",
+  "description": "A comprehensive tool for visualizing and fitting Electrochemical Impedance Spectroscopy data using equivalent circuits and SPSA optimization.",
+  "requestFramePermissions": []
+}
